@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "NexaGov Assistant",
+  "version": "1.1",
+  "description": "AI Co-pilot for Government Scheme Applications",
+
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "*://*.gov.in/*",
+    "*://*.nic.in/*",
+    "*://onlineservices.nsdl.com/*",
+    "*://tin.tin.nsdl.com/*",
+    "*://*.utiitsl.com/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.gov.in/*",
+        "*://*.nic.in/*",
+        "*://onlineservices.nsdl.com/*",
+        "*://tin.tin.nsdl.com/*",
+        "*://*.utiitsl.com/*"
+      ],
+      "js": [
+        "sidebar.js",
+        "schemes.js",
+        "detector.js",
+        "content.js"
+      ],
+      "css": ["sidebar.css"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "action": {
+    "default_title": "NexaGov Assistant"
+  }
+}

@@ -1,0 +1,83 @@
+﻿#nexagov-sidebar {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 320px;
+  height: 100vh;
+  background: rgba(15, 23, 42, 0.18);
+  color: #e2e8f0;
+  z-index: 999999;
+  padding: 16px;
+  box-shadow: -4px 0 10px rgba(0, 0, 0, 0.14);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  overflow-y: auto;
+  pointer-events: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+#nexagov-sidebar h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #f8fafc;
+}
+
+#nexa-status {
+  margin: 0 0 14px;
+  color: #93c5fd;
+  font-size: 13px;
+}
+
+.nexa-summary,
+.nexa-pointer,
+.nexa-portal,
+.nexa-step {
+  background: rgba(15, 23, 42, 0.24);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.nexa-summary,
+.nexa-pointer,
+.nexa-portal {
+  display: grid;
+  gap: 6px;
+}
+
+.nexa-portal-title,
+.nexa-step-title {
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.nexa-list {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+.nexa-list li {
+  margin: 2px 0;
+}
+
+.nexa-step--active {
+  border-color: #60a5fa;
+}
+
+.nexa-step--completed {
+  border-color: #34d399;
+  opacity: 0.85;
+}
+
+.nexa-highlight-required {
+  outline: 2px solid #f59e0b !important;
+  outline-offset: 1px;
+  background-color: rgba(245, 158, 11, 0.08) !important;
+}
+
+.nexa-hover-focus {
+  outline: 2px solid rgba(96, 165, 250, 0.95) !important;
+  outline-offset: 2px;
+}
